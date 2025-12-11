@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nitro V 15 // DXDIAG ANALYZER</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <meta name="theme-color" content="#050505"/>
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+
+    <div id="ui-layer">
+        <header>
+            <h1>SYSTEM <span class="glitch" data-text="ANALYSIS">ANALYSIS</span></h1>
+            <p>NITRO WINGMAN PROTOCOL v1.0</p>
+        </header>
+
+        <div id="drop-zone">
+            <p>DRAG & DROP <strong>dxdiag.txt</strong> HERE</p>
+            <p class="subtext">Don't be shy, show me your specs.</p>
+            <input type="file" id="fileInput" accept=".txt" hidden>
+        </div>
+
+        <div id="results" class="hidden">
+            <div class="stat-box">
+                <h3>CPU MODEL</h3>
+                <p id="cpu-data">WAITING...</p>
+            </div>
+            <div class="stat-box">
+                <h3>GPU FIREPOWER</h3>
+                <p id="gpu-data">WAITING...</p>
+            </div>
+            <div class="stat-box">
+                <h3>MEMORY</h3>
+                <p id="ram-data">WAITING...</p>
+            </div>
+            <div id="chaos-message"></div>
+        </div>
+    </div>
+
+    <canvas id="bg-canvas"></canvas>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
